@@ -1,0 +1,29 @@
+# Recreates the Minemen-style mechanic where a player can throw a wind charge at their
+# feet while airborne to stall/cancel falling velocity. Values are intentionally small
+# so the mechanic feels like a clean velocity reset instead of flight.
+
+# Permission required to use the mechanic.
+permission: minemenwindcharge.use
+
+# Only trigger when the shooter is airborne.
+require-airborne: true
+
+# Only trigger when the wind charge hits close to the shooter's feet.
+max-horizontal-distance: 1.45
+max-vertical-distance-below-feet: 1.25
+max-vertical-distance-above-feet: 0.55
+
+# Velocity applied after the hit. The downward component is removed first, then this
+# small lift keeps the player suspended briefly and makes repeated cancels possible.
+upward-boost: 0.16
+horizontal-retention: 0.72
+max-horizontal-speed: 0.55
+
+# Reset fall distance so no fall damage accumulates from successful cancels.
+reset-fall-distance: true
+
+# Optional cooldown in ticks. Keep at 0 to allow repeated pro-mechanic chaining.
+cooldown-ticks: 0
+
+# Cosmetic feedback when a cancel succeeds.
+play-feedback: true

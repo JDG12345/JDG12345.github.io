@@ -1,0 +1,10 @@
+name: MinemenWindChargeCancel
+version: 1.0.0
+main: io.github.jdg12345.minemenwindcharge.MinemenWindChargeCancelPlugin
+api-version: '1.21'
+author: JDG12345
+description: Recreates the repeatable Minemen-style wind charge fall velocity cancel mechanic.
+permissions:
+  minemenwindcharge.use:
+    description: Allows a player to trigger the wind charge velocity cancel mechanic.
+    default: true
